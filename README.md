@@ -25,7 +25,7 @@ Unity 6, C#, URP 2D Lights, Animator, UI (TextMeshPro)
 Download the build from the **Releases** page, unzip it and run `Wickfall.exe`.
 
 ## Screenshots
-(add screenshots here)
+//////////////////////////////////////////////////////////
 
 ## Author
-Your name
+HAMDA AZIB
